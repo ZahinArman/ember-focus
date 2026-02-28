@@ -395,26 +395,13 @@ body.stage-3 { background: var(--stage3-bg); }
 }
 
 .app-name {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.45rem;
-  margin-bottom: 1rem;
-}
-
-.app-name span {
   font-family: 'Lora', serif;
   font-size: 0.78rem;
   font-weight: 400;
   color: var(--taupe);
   letter-spacing: 0.38em;
   text-transform: uppercase;
-}
-
-.app-logo {
-  width: clamp(84px, 26vw, 120px);
-  height: auto;
-  display: block;
+  margin-bottom: 1rem;
 }
 
 .motivation-line {
@@ -1146,10 +1133,7 @@ body.stage-3 { background: var(--stage3-bg); }
 <!-- ===== STAGE 1 – MOTIVATION ===== -->
 <section class="stage active" id="stage1">
   <div class="motivation-card fade-in-up">
-    <div class="app-name">
-      <img class="app-logo" src="./logo.png" alt="Ember Focus logo">
-      <span>Ember Focus</span>
-    </div>
+    <div class="app-name">Ember Focus</div>
     <div class="time-greeting" id="timeGreeting">Good evening</div>
     <div class="motivation-line" id="motivationLine">You already know what matters.</div>
     <div class="card-divider"></div>
